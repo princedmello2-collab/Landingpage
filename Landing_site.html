@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E.D.I.T.H — Web Dev Studio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="landingsite.css" />
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Main Navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero">E.D.I.T.H</a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#features">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#testimonials">Testimonials</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#pricing">Pricing</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button
+              type="button"
+              class="btn btn-primary px-3 fw-semibold"
+              data-bs-toggle="modal"
+              data-bs-target="#signUpModal"
+            >
+              Sign Up
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header id="hero" class="hero-section text-white py-5">
+    <div class="container py-lg-5">
+      <div class="row align-items-center g-5">
+        <div class="col-12 col-lg-7">
+          <span class="badge bg-primary-subtle text-primary-emphasis px-3 py-2 rounded-pill mb-3 fw-semibold">
+           • Available for Freelance
+          </span>
+          <h1 class="display-4 fw-extrabold mb-3 hero-title">
+            Clean, fast websites built to grow your brand.
+          </h1>
+          <p class="lead text-emphasis mb-4">
+            I design and develop responsive, accessible web experiences using modern HTML, CSS, and Bootstrap—tailored for startups, creators, and local businesses.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#pricing" class="btn btn-primary btn-lg px-4 fw-semibold">View Plans</a>
+            <a href="#features" class="btn btn-outline-light btn-lg px-4">Explore Features</a>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-5">
+          <div class="hero-card p-4 rounded-4">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <span class="dot bg-danger"></span>
+              <span class="dot bg-warning"></span>
+              <span class="dot bg-success"></span>
+              <span class="small text-secondary ms-2">portfolio-build.html</span>
+            </div>
+            <p class="mb-2 text-info fw-semibold">Performance Checklist</p>
+            <ul class="list-unstyled mb-0 small text-light">
+              <li class="mb-2">✓ Mobile-first responsive grid</li>
+              <li class="mb-2">✓ Semantic, accessible HTML5</li>
+              <li class="mb-2">✓ Smooth CSS keyframe transitions</li>
+              <li>✓ Built-in form validation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="features" class="py-5 bg-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Everything You Need to Launch</h2>
+          <p class="text-muted">Focused on speed, clean structure, and seamless mobile layouts.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm feature-card p-4">
+              <div class="icon-box mb-3">🏎️</div>
+              <h3 class="h5 fw-bold">Fast & Lightweight</h3>
+              <p class="text-muted mb-0">
+                Modular HTML and clean external CSS ensure quick page loads on every connection.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm feature-card p-4">
+              <div class="icon-box mb-3">📱</div>
+              <h3 class="h5 fw-bold">100% Responsive</h3>
+              <p class="text-muted mb-0">
+                Tested across phones, tablets, and desktops with Bootstrap grids and custom media queries.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm feature-card p-4">
+              <div class="icon-box mb-3">🛡️</div>
+              <h3 class="h5 fw-bold">Validated Forms</h3>
+              <p class="text-muted mb-0">
+                Smart client-side validation prevents broken submissions and guides users cleanly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="py-5 bg-light">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">What Our Clients Say</h2>
+          <p class="text-muted">Feedback from recent launches and collaborations.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4 testimonial-card">
+              <p class="mb-4 text-secondary">
+                "Prince turned our rough wireframe into a fast, responsive landing page in under a week. Mobile conversions jumped immediately."
+              </p>
+              <div class="mt-auto">
+                <h6 class="fw-bold mb-0">Prince Dmello</h6>
+                <small class="text-muted">Founder, E.D.I.T.H</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4 testimonial-card">
+              <p class="mb-4 text-secondary">
+                "Super clean code structure—easy for our in-house team to maintain and update without breaking any styles."
+              </p>
+              <div class="mt-auto">
+                <h6 class="fw-bold mb-0">Claire Thompson</h6>
+                <small class="text-muted">Product Lead, StudioK</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 border-0 shadow-sm p-4 testimonial-card">
+              <p class="mb-4 text-secondary">
+                "Great eye for spacing, typography, and subtle hover animations. Our portfolio finally looks like a real product."
+              </p>
+              <div class="mt-auto">
+                <h6 class="fw-bold mb-0">Robin Williams</h6>
+                <small class="text-muted">Creative Director</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="py-5 bg-white">
+      <div class="container py-3">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Simple, Transparent Pricing</h2>
+          <p class="text-muted">Pick a package that matches your project stage.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Starter -->
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm border pricing-card">
+              <div class="card-body d-flex flex-column p-4">
+                <h5 class="card-title text-muted text-uppercase fw-semibold">Starter</h5>
+                <h3 class="display-6 fw-bold my-3">₹4,000<span class="fs-6 text-muted fw-normal"> / month</span></h3>
+                <p class="text-muted">Best for a personal portfolio or single landing page.</p>
+                <ul class="list-unstyled my-3">
+                  <li class="mb-2">✓ 1 Responsive Page</li>
+                  <li class="mb-2">✓ Contact Form Validation</li>
+                  <li class="mb-2">✓ Basic SEO Setup</li>
+                </ul>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary mt-auto w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#signUpModal"
+                >
+                  Get Started
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow border-primary pricing-card">
+              <div class="card-header bg-primary text-white text-center fw-semibold py-2">
+                Most Popular
+              </div>
+              <div class="card-body d-flex flex-column p-4">
+                <h5 class="card-title text-primary text-uppercase fw-semibold">Pro</h5>
+                <h3 class="display-6 fw-bold my-3">₹8,000<span class="fs-6 text-muted fw-normal"> / month</span></h3>
+                <p class="text-muted">Ideal for growing startups and multi-page sites.</p>
+                <ul class="list-unstyled my-3">
+                  <li class="mb-2">✓ Up to 5 Custom Pages</li>
+                  <li class="mb-2">✓ Custom Animations & UI</li>
+                  <li class="mb-2">✓ Mobile & Speed Optimization</li>
+                  <li class="mb-2">✓ 1 Month Free Support</li>
+                </ul>
+                <button
+                  type="button"
+                  class="btn btn-primary mt-auto w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#signUpModal"
+                >
+                  Choose Pro
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="card h-100 shadow-sm border pricing-card">
+              <div class="card-body d-flex flex-column p-4">
+                <h5 class="card-title text-muted text-uppercase fw-semibold">Business</h5>
+                <h3 class="display-6 fw-bold my-3">₹16,000<span class="fs-6 text-muted fw-normal"> / month</span></h3>
+                <p class="text-muted">Full-stack builds with custom backend features.</p>
+                <ul class="list-unstyled my-3">
+                  <li class="mb-2">✓ Unlimited Pages</li>
+                  <li class="mb-2">✓ Backend & Database Setup</li>
+                  <li class="mb-2">✓ Custom API Integrations</li>
+                  <li class="mb-2">✓ Priority Support</li>
+                </ul>
+                <button
+                  type="button"
+                  class="btn btn-outline-primary mt-auto w-100"
+                  data-bs-toggle="modal"
+                  data-bs-target="#signUpModal"
+                >
+                  Choose Business
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="bg-dark text-light py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold mb-2">E.D.I.T.H</h5>
+          <p class="text-small mb-0">
+            Crafting clean, responsive websites from Mumbai.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-4 text-md-center">
+          <ul class="list-inline mb-0">
+            <li class="list-inline-item mx-2"><a href="#hero" class="footer-link">Home</a></li>
+            <li class="list-inline-item mx-2"><a href="#features" class="footer-link">Features</a></li>
+            <li class="list-inline-item mx-2"><a href="#testimonials" class="footer-link">Testimonials</a></li>
+            <li class="list-inline-item mx-2"><a href="#pricing" class="footer-link">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-md-4 text-md-end">
+          <p class="text-secondary small mb-0">&copy; 2026 E.D.I.T.H All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div
+    class="modal fade"
+    id="signUpModal"
+    tabindex="-1"
+    aria-labelledby="signUpModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="signUpModalLabel">Get Started with E.D.I.T.H</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+
+        <form action="#" method="post">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="signUpName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="signUpName" placeholder="Prince" required />
+            </div>
+
+            <div class="mb-3">
+              <label for="signUpEmail" class="form-label">Email Address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="signUpEmail"
+                placeholder="you@example.com"
+                pattern="[^@\s]+@[^@\s]+\.[^@\s]{2,}"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="signUpPassword" class="form-label">Password</label>
+              <input
+                type="password"
+                class="form-control"
+                id="signUpPassword"
+                placeholder="Minimum 8 characters"
+                minlength="8"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-primary">Create Account</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
